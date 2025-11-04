@@ -1,0 +1,8 @@
+agno
+pypdf
+lancedb
+ollama
+fastapi
+uvicorn
+tantivy
+pandas
